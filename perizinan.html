@@ -3,194 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SIPPEKA | Dinas Pendidikan DIY</title>
-  <link rel="icon" href="https://baldikbantul.jogjaprov.go.id/wp-content/uploads/2024/01/Coat_of_arms_of_Yogyakarta.svg.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <title>SEPPEKA</title>
+  <link rel="icon" href="https://baldikbantul.jogjaprov.go.id/wp-content/uploads/2024/01/Coat_of_arms_of_Yogyakarta.svg.png" type="image/x-icon">
   <style>
-    :root {
-      --primary-color: #1a2a6c;
-      --accent-color: #fdbb2d;
-      --glass-bg: rgba(255, 255, 255, 0.07);
-      --glass-border: rgba(255, 255, 255, 0.12);
-    }
-
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: radial-gradient(circle at top left, #1e3c72, #2a5298, #0f2027);
-      font-family: 'Inter', sans-serif;
-      color: #ffffff;
-      overflow-x: hidden;
-    }
-
-    /* Background Dekorasi */
-    body::before {
-      content: "";
-      position: absolute;
-      width: 300px;
-      height: 300px;
-      background: rgba(253, 187, 45, 0.1);
-      border-radius: 50%;
-      top: 10%;
-      right: 15%;
-      filter: blur(80px);
-      z-index: -1;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 550px;
-      text-align: center;
-      padding: 60px 40px;
-      background: var(--glass-bg);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-radius: 30px;
-      border: 1px solid var(--glass-border);
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
-      transition: transform 0.4s ease;
-    }
-
-    .logo {
-      width: 100px;
-      margin-bottom: 30px;
-      filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.2));
-    }
-
-    .header-group {
-      margin-bottom: 45px;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      font-weight: 700;
-      margin: 0;
-      letter-spacing: 2px;
-      background: linear-gradient(to right, #fff, #cbd5e1);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .subtitle {
-      font-size: 0.95rem;
-      font-weight: 300;
-      color: #94a3b8;
-      margin-top: 10px;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-    }
-
-    .button-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .link-btn {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      background: rgba(255, 255, 255, 0.95);
-      color: #0f172a;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1.05rem;
-      border-radius: 14px;
-      transition: all 0.3s ease;
+      height: 100%;
       overflow: hidden;
+      font-family: sans-serif;
     }
-
-    .link-btn:hover {
-      background: #ffffff;
-      transform: translateY(-3px);
-      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
     }
-
-    .link-btn::after {
-      content: "→";
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .loader {
       position: absolute;
-      right: 25px;
-      opacity: 0;
-      transition: 0.3s;
-    }
-
-    .link-btn:hover::after {
-      opacity: 1;
-      right: 20px;
-    }
-
-    .btn-smk {
-      background: transparent;
-      border: 2px solid rgba(255, 255, 255, 0.8);
-      color: #ffffff;
-    }
-
-    .btn-smk:hover {
-      background: rgba(255, 255, 255, 0.1);
-      color: #ffffff;
-    }
-
-    footer {
-      margin-top: 50px;
-      font-size: 0.8rem;
-      font-weight: 400;
-      color: rgba(255, 255, 255, 0.5);
-      letter-spacing: 1px;
-    }
-
-    .divider {
-      width: 40px;
-      height: 3px;
-      background: var(--accent-color);
-      margin: 20px auto;
-      border-radius: 2px;
-    }
-
-    /* Mobile adjustments */
-    @media (max-width: 480px) {
-      .container { padding: 40px 25px; }
-      h1 { font-size: 1.8rem; }
-      .subtitle { font-size: 0.8rem; }
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.2rem;
+      color: #666;
+      z-index: 10;
     }
   </style>
 </head>
 <body>
-
-  <div class="container">
-    <img 
-      src="https://baldikbantul.jogjaprov.go.id/wp-content/uploads/2024/01/Coat_of_arms_of_Yogyakarta.svg.png" 
-      class="logo" 
-      alt="Logo DIY"
-    >
-
-    <div class="header-group">
-      <h1>SIPPEKA</h1>
-      <div class="divider"></div>
-      <div class="subtitle">Sistem Integrasi Penilai Perizinan Elektronik</div>
-      <div style="font-size: 0.85rem; color: #cbd5e1; margin-top: 5px;">SMK & SMA DIY</div>
-    </div>
-
-    <div class="button-stack">
-
-
-      <a href="https://psmk-dikporadiy.github.io/perizinan/smk" class="link-btn btn-smk">
-        Akses Perizinan SMK
-      </a>
-            <a href="https://psmk-dikporadiy.github.io/perizinan/sma" class="link-btn">
-        Akses Perizinan SMA
-      </a>
-    </div>
-
-    <footer>
-      DINAS DIKPORA DIY
-    </footer>
+  <div class="iframe-container">
+    <div class="loader" id="loader">Memuat Sistem...</div>
+    <iframe 
+      src="https://script.google.com/macros/s/AKfycbyFWsi0JdnT-i30_0dvmIXVAt0ueq3wF0LZ3ro9dvmdezuB_6OUlSW-RNU033IHyePHMA/exec" 
+      onload="document.getElementById('loader').style.display='none';"
+      allowfullscreen>
+    </iframe>
   </div>
-
 </body>
 </html>
